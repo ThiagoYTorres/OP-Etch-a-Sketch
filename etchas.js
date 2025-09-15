@@ -36,9 +36,10 @@ let opacity = 0.5
             container.style.height = `${vol.value * 10}px`
             grid.appendChild(quadrado)
             
+
     quadrado.addEventListener('mouseover', (e) => {
-        e.target.classList.add('novacor')
-        
+        const novacor = Math.floor(Math.random() * 1000000)
+        e.target.style.backgroundColor = `#${novacor}`
         e.target.style.opacity = Number(e.target.style.opacity) + 0.05
         console.log( e.target.style.opacity = Number(e.target.style.opacity) + 0.25)
     })
@@ -49,3 +50,6 @@ let opacity = 0.5
 // let quadrado2 = document.createElement('div')
 // quadrado2.classList.add('quadrado')
 // grid.appendChild(quadrado2)
+
+
+console.log(novacor)
