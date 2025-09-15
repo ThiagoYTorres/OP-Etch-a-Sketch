@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    padding-top: 30px;
+    padding-bottom: 50px;
+    max-width: 500px;
+    margin: auto;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    margin-bottom: 20px;
+}
+.number{
+    margin-bottom: 60px;
+}
+.vol{
+    margin-bottom: 30px;
+}
+.squares{
+    display: flex;
+    flex-wrap: wrap;
+}
+.quadrado{
+    background-color: aliceblue;
+    border: black 0.5px solid;
+    width: 10px;
+    height: 10px;
+    opacity: 0.25;
+    transition: 0.1s;
+}
+.quadrado:hover{
+    transform: scale(1.9);
+}
+.novacor{
+    background-color: rgb(26, 141, 141);
+    
+}
+.container{
+    height: 200px;
+    width: 200px;
+    margin: 0 auto;
+}
